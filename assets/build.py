@@ -9,7 +9,7 @@ import json, os, re, sys, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date
 from ink import *
-from panels import PANELS
+from panels import PANELS, rifle
 
 USER, START = "Assassin-1234", 2020
 
@@ -118,6 +118,46 @@ def commits(data, small):
     return page(w, h, art, f"{data['last_year']:,} contributions in the last 12 months, {data['total']:,} since {START}, {data['stars']} stars. Best recent month: {say}", BOB + BLINK)
 
 
+def bag(count, small):
+    """Everything from the other panels, on his back."""
+    w, h = (640, 800) if small else (1200, 560)
+    cx, foot = (320, 746) if small else (800, 514)
+    art = rays(cx, foot - 210, 330, 90, 5, "#cfcfcf") + f'<rect y="{foot}" width="{w}" height="{h - foot}" fill="{PAPER}"/>' + line(f"M0 {foot}H{w}", 5)
+    def put(x, y, turn, what, s=1):
+        return f'<g transform="translate({x} {y}) rotate({turn}) scale({s})">{what}</g>'
+    guitar = line("M0-60V-190", 22) + line("M0-60V-188", 12, "#8a5a3c") + line("M-15-190L-11-238H13L15-190Z", 5, fill=PINK) + line("M-40 40C-66 0-44-24-34-40-30-66-12-62 0-58 12-62 30-66 34-40 44-24 66 0 40 40Z", 5, fill=PINK)
+    scope = line("M-20 60V-110H20V60Z", 5, fill=POP) + line("M-27-110V-156H27V-110Z", 5, fill=PAPER) + line("M-20-70H20", 5)
+    laptop = line("M-62-50H62V50H-62Z", 5, fill=INK) + text("</>", 0, 14, 42, POP, "loud", .5)
+    pan = line("M0 70V-20", 13) + f'<circle cy="-60" r="46" fill="{INK}"/><circle cy="-60" r="32" fill="{PAPER}"/><circle cy="-60" r="14" fill="{POP}"/>'
+    plate = f'<circle r="56" fill="{INK}"/><circle r="47" fill="none" stroke="{POP}" stroke-width="5"/>' + text("100", 0, 14, 38, PAPER, "loud", .5)
+    book = line("M-36-50H36V50H-36Z", 5, fill=PAPER) + line("M-24-50V50M-8-24H22M-8-6H22", 4)
+    medal = line("M-20-64L0 0L20-64", 9, POP) + f'<circle cy="14" r="25" fill="{PAPER}" stroke="{INK}" stroke-width="5"/>' + text("3", 0, 26, 33, cut="loud", anchor=.5)
+    y = foot - 330
+    art += put(cx - 112, y + 20, -28, guitar, .92) + put(cx + 4, y + 16, 8, scope, .95) + put(cx + 116, y + 30, -62, rifle(1.02)) + put(cx + 62, y - 6, 22, pan, .95)
+    art += put(cx - 56, y - 6, -14, book, .95) + put(cx + 226, foot - 178, 14, laptop, .8) + put(cx - 218, foot - 184, 0, plate, .9)
+    # the bag
+    b = foot - 330
+    shape = f"M{cx - 150} {b + 30}C{cx - 200} {b + 60} {cx - 206} {b + 130} {cx - 206} {foot - 50}Q{cx - 206} {foot - 6} {cx - 160} {foot - 6}H{cx + 160}Q{cx + 206} {foot - 6} {cx + 206} {foot - 50}C{cx + 206} {b + 130} {cx + 200} {b + 60} {cx + 150} {b + 30}Z"
+    art += line(shape, 6, fill="#d9d9d9") + f'<clipPath id="bag"><path d="{shape}"/></clipPath><path d="M{cx - 230} {b}H{cx - 120}Q{cx - 170} {b + 170} {cx - 100} {foot}H{cx - 230}Z" fill="url(#t1)" opacity=".6" clip-path="url(#bag)"/>'
+    for d in (-1, 1):  # side pockets, for whatever didn't fit
+        x = cx + d * 214
+        art += line(f"M{x - 42} {foot - 150}H{x + 42}L{x + 36} {foot - 26}Q{x + 34} {foot - 8} {x + 14} {foot - 8}H{x - 14}Q{x - 34} {foot - 8} {x - 36} {foot - 26}Z", 6, fill="#d9d9d9") + line(f"M{x - 46} {foot - 152}H{x + 46}", 14)
+    art += line(f"M{cx - 160} {b + 12}Q{cx} {b - 8} {cx + 160} {b + 12}L{cx + 156} {b + 44}Q{cx} {b + 26} {cx - 156} {b + 44}Z", 6, fill=INK)
+    art += put(cx - 112, b + 100, 6, medal, .95)
+    straps = line("M-27-32Q-34 4-30 34M27-32Q34 4 30 34", 10)
+    art += me(cx, foot - 76, .94, "strain", left="M-32-16Q-62 6-31 6", right="M32-16Q62 6 31 6", front=straps)
+    drop = lambda x, y: f'<path d="M{x} {y}q-9 14 0 19 9-5 0-19Z" fill="{PAPER}" stroke="{INK}" stroke-width="3.5"/>'
+    art += drop(cx + 86, foot - 222) + drop(cx + 100, foot - 186)
+    big = f'stroke="{INK}" stroke-width="12" stroke-linejoin="round" paint-order="stroke"'
+    if small:
+        art += text(str(count), 24, 186, 118, POP, "loud", 0, big) + text("things in the bag", 26, 226, 25)
+        art += bubble(["It's not heavy."], 134, foot - 66, (cx - 58, foot - 124), 25)
+    else:
+        art += text(str(count), 60, 292, 190, POP, "loud", 0, big) + text("things in the bag", 66, 344, 30)
+        art += bubble(["It's not heavy."], 396, 440, (cx - 60, foot - 122), 28)
+    return page(w, h, art + caption(["What I carry around"], 20, 20), f"{count} things in the bag. It's not heavy.", BLINK)
+
+
 def main():
     path = HERE / "numbers.json"
     if "--fetch" in sys.argv:
@@ -128,8 +168,9 @@ def main():
     data = json.loads(path.read_text("utf-8"))
     out = HERE / "manga"
     out.mkdir(exist_ok=True)
+    count = (HERE.parent / "README.md").read_text("utf-8").count("<code>")
     files = {k: fn() for k, fn in PANELS.items()}
-    files |= {"cover": cover(False), "cover-small": cover(True), "commits": commits(data, False), "commits-small": commits(data, True)}
+    files |= {"cover": cover(False), "cover-small": cover(True), "commits": commits(data, False), "commits-small": commits(data, True), "bag": bag(count, False), "bag-small": bag(count, True)}
     for k, v in files.items():
         (out / f"{k}.svg").write_text(v, "utf-8", newline="\n")
 

@@ -47,13 +47,21 @@ Otherwise I'm at the gym or watching anime, which you could probably tell.
 
 ## Inventory
 
+<picture><source media="(max-width: 600px)" srcset="assets/manga/bag-small.svg"><img src="assets/manga/bag.svg" width="100%" alt="A small cartoon me under an enormous bag with a rifle, a pink guitar, a telescope, medals, a laptop and a frying pan sticking out. I am saying: it's not heavy."></picture>
+
 <table>
-<tr><td><b>Agents</b></td><td><code>LangGraph</code> <code>LangChain</code> <code>PydanticAI</code> <code>Claude</code> <code>OpenAI</code> <code>Pinecone</code> <code>Milvus</code> <code>Neo4j</code></td></tr>
-<tr><td><b>ML</b></td><td><code>PyTorch</code> <code>TensorFlow</code> <code>scikit-learn</code> <code>XGBoost</code> <code>Hugging Face</code> <code>Pandas</code> <code>NumPy</code></td></tr>
-<tr><td><b>Breaking in</b></td><td><code>whitebox</code> <code>blackbox</code> <code>exploit chaining</code> <code>SQL injection</code> <code>CVE triage</code></td></tr>
-<tr><td><b>Backend</b></td><td><code>Python</code> <code>Node.js</code> <code>TypeScript</code> <code>C++</code> <code>SQL</code> <code>FastAPI</code> <code>Solidity</code></td></tr>
-<tr><td><b>Running it</b></td><td><code>Docker</code> <code>Kubernetes</code> <code>AWS</code> <code>Azure</code> <code>Linux</code> <code>CI/CD</code></td></tr>
-<tr><td><b>Making it pretty</b></td><td><code>React</code> <code>Three.js</code> <code>GLSL</code> <code>Tailwind</code></td></tr>
+<tr><td><b>Languages</b></td><td><code>Python</code> <code>C++</code> <code>JavaScript</code> <code>TypeScript</code> <code>SQL</code> <code>GLSL</code> <code>HTML</code> <code>CSS</code></td></tr>
+<tr><td><b>Agents</b></td><td><code>LangGraph</code> <code>LangChain</code> <code>PydanticAI</code> <code>Claude</code> <code>OpenAI</code> <code>Microsoft Foundry</code> <code>multi-agent systems</code> <code>ReAct</code> <code>function calling</code> <code>RAG</code> <code>persistent memory</code> <code>context compression</code> <code>model routing</code> <code>drift detection</code> <code>evals</code></td></tr>
+<tr><td><b>Machine learning</b></td><td><code>PyTorch</code> <code>TensorFlow</code> <code>scikit-learn</code> <code>XGBoost</code> <code>Hugging Face</code> <code>BERT</code> <code>sentence-transformers</code> <code>NLP</code> <code>computer vision</code> <code>graph neural networks</code> <code>fine-tuning</code> <code>self-hosted models</code></td></tr>
+<tr><td><b>Breaking in</b></td><td><code>whitebox</code> <code>blackbox</code> <code>exploit chaining</code> <code>business logic flaws</code> <code>tenant isolation</code> <code>SQL injection</code> <code>CVE triage</code> <code>sandboxing</code> <code>patch verification</code></td></tr>
+<tr><td><b>Data</b></td><td><code>Pandas</code> <code>NumPy</code> <code>Plotly</code> <code>Matplotlib</code> <code>forecasting</code> <code>Monte Carlo</code> <code>A/B testing</code> <code>ETL</code> <code>satellite imagery</code> <code>GPS telemetry</code></td></tr>
+<tr><td><b>Databases</b></td><td><code>PostgreSQL</code> <code>MongoDB</code> <code>Redis</code> <code>SQLite</code> <code>Supabase</code> <code>Pinecone</code> <code>Milvus</code> <code>Chroma</code> <code>Neo4j</code></td></tr>
+<tr><td><b>Backend</b></td><td><code>Node.js</code> <code>Express</code> <code>FastAPI</code> <code>REST</code> <code>WebSockets</code> <code>microservices</code> <code>distributed systems</code></td></tr>
+<tr><td><b>Running it</b></td><td><code>Docker</code> <code>Kubernetes</code> <code>AWS Lambda</code> <code>EC2</code> <code>S3</code> <code>Azure</code> <code>Linux</code> <code>Git</code> <code>GitHub Actions</code> <code>CI/CD</code> <code>Prometheus</code></td></tr>
+<tr><td><b>Making it pretty</b></td><td><code>React</code> <code>SolidJS</code> <code>Vite</code> <code>Three.js</code> <code>Tailwind</code> <code>Framer Motion</code> <code>Radix UI</code> <code>Recharts</code> <code>EJS</code></td></tr>
+<tr><td><b>My Discord era</b></td><td><code>discord.js</code> <code>npm packages</code> <code>node-canvas</code> <code>FFmpeg</code> <code>sharp</code></td></tr>
+<tr><td><b>Weird stuff</b></td><td><code>EEG hardware</code> <code>analog circuits</code> <code>signal processing</code> <code>wake words</code> <code>network bonding</code> <code>peer-to-peer compute</code> <code>smart contracts</code> <code>prediction markets</code></td></tr>
+<tr><td><b>People stuff</b></td><td><code>developer advocacy</code> <code>community building</code> <code>technical writing</code> <code>SEO</code> <code>go-to-market</code> <code>product roadmaps</code> <code>user research</code> <code>enterprise sales</code></td></tr>
 </table>
 
 ## Next chapter
