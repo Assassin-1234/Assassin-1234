@@ -34,10 +34,6 @@ Right now I'm working on **[Pyrexis](https://pyrexis.in)**. It reads your code, 
 
 ## Chapter 3: Side quests
 
-<details>
-<summary><b>78 asteroids, a brain reader, a 100 kg bench and a pink guitar.</b> Click to open.</summary>
-<br>
-
 <p>
 <img src="assets/manga/rocks.svg" width="419" alt="One week. 78 new asteroids. Not an astronomer by the way. There are exactly 78 rocks in this panel.">
 <img src="assets/manga/brain.svg" width="419" alt="Built a brain reader from scratch. The screen says I am thinking about lunch.">
@@ -49,8 +45,6 @@ The asteroids are real, I submitted them to the Minor Planet Center. The brain r
 
 Otherwise I'm at the gym or watching anime, which you could probably tell.
 
-</details>
-
 ## Inventory
 
 <table>
@@ -58,13 +52,6 @@ Otherwise I'm at the gym or watching anime, which you could probably tell.
 <tr><td><b>Agents</b></td><td><code>LangGraph</code> <code>LangChain</code> <code>PydanticAI</code> <code>Claude</code> <code>OpenAI</code> <code>Microsoft&nbsp;Foundry</code> <code>multi-agent&nbsp;systems</code> <code>ReAct</code> <code>function&nbsp;calling</code> <code>RAG</code> <code>persistent&nbsp;memory</code> <code>context&nbsp;compression</code> <code>model&nbsp;routing</code> <code>drift&nbsp;detection</code> <code>evals</code></td></tr>
 <tr><td><b>Machine learning</b></td><td><code>PyTorch</code> <code>TensorFlow</code> <code>scikit-learn</code> <code>XGBoost</code> <code>Hugging&nbsp;Face</code> <code>BERT</code> <code>sentence-transformers</code> <code>NLP</code> <code>computer&nbsp;vision</code> <code>graph&nbsp;neural&nbsp;networks</code> <code>fine-tuning</code> <code>self-hosted&nbsp;models</code></td></tr>
 <tr><td><b>Breaking in</b></td><td><code>whitebox</code> <code>blackbox</code> <code>exploit&nbsp;chaining</code> <code>business&nbsp;logic&nbsp;flaws</code> <code>tenant&nbsp;isolation</code> <code>SQL&nbsp;injection</code> <code>CVE&nbsp;triage</code> <code>sandboxing</code> <code>patch&nbsp;verification</code></td></tr>
-</table>
-
-<details>
-<summary><b>67 more things.</b> Databases, frontend, my Discord era, weird stuff.</summary>
-<br>
-
-<table>
 <tr><td><b>Data</b></td><td><code>Pandas</code> <code>NumPy</code> <code>Plotly</code> <code>Matplotlib</code> <code>forecasting</code> <code>Monte&nbsp;Carlo</code> <code>A/B&nbsp;testing</code> <code>ETL</code> <code>satellite&nbsp;imagery</code> <code>GPS&nbsp;telemetry</code></td></tr>
 <tr><td><b>Databases</b></td><td><code>PostgreSQL</code> <code>MongoDB</code> <code>Redis</code> <code>SQLite</code> <code>Supabase</code> <code>Pinecone</code> <code>Milvus</code> <code>Chroma</code> <code>Neo4j</code></td></tr>
 <tr><td><b>Backend</b></td><td><code>Node.js</code> <code>Express</code> <code>FastAPI</code> <code>REST</code> <code>WebSockets</code> <code>microservices</code> <code>distributed&nbsp;systems</code></td></tr>
@@ -74,8 +61,6 @@ Otherwise I'm at the gym or watching anime, which you could probably tell.
 <tr><td><b>Weird stuff</b></td><td><code>EEG&nbsp;hardware</code> <code>analog&nbsp;circuits</code> <code>signal&nbsp;processing</code> <code>wake&nbsp;words</code> <code>network&nbsp;bonding</code> <code>peer-to-peer&nbsp;compute</code> <code>smart&nbsp;contracts</code> <code>prediction&nbsp;markets</code></td></tr>
 <tr><td><b>People stuff</b></td><td><code>developer&nbsp;advocacy</code> <code>community&nbsp;building</code> <code>technical&nbsp;writing</code> <code>SEO</code> <code>go-to-market</code> <code>product&nbsp;roadmaps</code> <code>user&nbsp;research</code> <code>enterprise&nbsp;sales</code></td></tr>
 </table>
-
-</details>
 
 ## Next chapter
 
