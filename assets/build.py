@@ -10,6 +10,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import date
 from ink import *
 from panels import PANELS
+from strips import strips
 
 USER, START = "Assassin-1234", 2020
 
@@ -129,6 +130,7 @@ def main():
     out = HERE / "manga"
     out.mkdir(exist_ok=True)
     files = {k: fn() for k, fn in PANELS.items()}
+    files |= strips()
     files |= {"cover": cover(False), "cover-small": cover(True), "commits": commits(data, False), "commits-small": commits(data, True)}
     for k, v in files.items():
         (out / f"{k}.svg").write_text(v, "utf-8", newline="\n")

@@ -4,12 +4,7 @@ Hey, I'm Angad. I run two startups, I'm doing my BCA in between, and if I set my
 
 ## Chapter 1: Picking a lane
 
-<p>
-<img src="assets/manga/rifle.svg" width="419" alt="At 15 I picked up an air rifle.">
-<img src="assets/manga/bronze.svg" width="419" alt="80+ medals. National bronze. 12 international selection trials.">
-<img src="assets/manga/three.svg" width="419" alt="Also: school and a startup job. I can do all three.">
-<img src="assets/manga/lane.svg" width="419" alt="I could not do all three. So I picked building. The rifle is on the wall with a tag that says BRB.">
-</p>
+<picture><source media="(max-width: 600px)" srcset="assets/manga/lane-strip-small.svg"><img src="assets/manga/lane-strip.svg" width="100%" alt="At 15 I picked up an air rifle. 80+ medals, national bronze, 12 international selection trials. My neck hurts. Also: school and a startup job. I can do all three. I could not do all three. So I picked building. The rifle hangs on the wall with a tag that says BRB."></picture>
 
 I shot 10m air rifle for five years. That got me 80+ medals, a bronze at Nationals, 12 international selection trials and a spot on the Indian team.
 
@@ -34,12 +29,7 @@ Right now I'm working on **[Pyrexis](https://pyrexis.in)**. It reads your code, 
 
 ## Chapter 3: Side quests
 
-<p>
-<img src="assets/manga/rocks.svg" width="419" alt="One week. 78 new asteroids. Not an astronomer by the way. There are exactly 78 rocks in this panel.">
-<img src="assets/manga/brain.svg" width="419" alt="Built a brain reader from scratch. The screen says I am thinking about lunch.">
-<img src="assets/manga/gym.svg" width="419" alt="100 kg bench. Short arms help.">
-<img src="assets/manga/guitar.svg" width="419" alt="Yes, my guitar is pink.">
-</p>
+<picture><source media="(max-width: 600px)" srcset="assets/manga/quests-strip-small.svg"><img src="assets/manga/quests-strip.svg" width="100%" alt="One week, 78 new asteroids. Not an astronomer by the way. Built a brain reader from scratch, it says I am thinking about lunch. 100 kg bench, short arms help. Yes, my guitar is pink."></picture>
 
 The asteroids are real, I submitted them to the Minor Planet Center. The brain reader is real too, it's an EEG I built from the analog circuit up. I've also got into another company's production AI agent from the outside (through their bug bounty, relax), reported bugs to NASA, built bots that trade prediction markets, and trained a model on a pile of old philosophy books. Sometimes I'm just scraping some corner of the internet nobody has heard of.
 
