@@ -1,29 +1,59 @@
-# Hello World!
+<a href="https://kohli.world"><picture><source media="(max-width: 600px)" srcset="assets/manga/cover-small.svg"><img src="assets/manga/cover.svg" width="100%" alt="Manga cover. Angad Kohli, cofounder of Audexis and SunnySideUp, ex rifle shooter, will be back. A small cartoon me is standing next to a ruler saying: yes, I'm short, moving on."></picture></a>
 
-I'm a 20yrs old student. CEO and Cofounder @ Audexis private limited. I like to contribute to open sourced projects and make fun stuff, I specialize in automation and backend with nodejs and databases alongside AI and machine learning. DM me on Discord @nearprotocol to hire/collaborate on stuff together! 
+Hey, I'm Angad. I run two startups, I'm doing my BCA in between, and if I set my mind to something I just do it, doesn't matter if I know anything about it yet. This is how I ended up here.
 
-## languages I know:
-       🍎 javascript
-       🍔 typescript
-       🍟 python
-       🥐 C
-       🥨 C++
-       💵 solidity
+## Chapter 1: Picking a lane
 
-## languages I'm learning: 
-       🍦 C#
-       ⚙ rust
+<p>
+<img src="assets/manga/rifle.svg" width="419" alt="At 15 I picked up an air rifle.">
+<img src="assets/manga/bronze.svg" width="419" alt="National bronze. Made the Indian team.">
+<img src="assets/manga/three.svg" width="419" alt="Also: school and a startup job. I can do all three.">
+<img src="assets/manga/lane.svg" width="419" alt="I could not do all three. So I picked building. The rifle is on the wall with a tag that says BRB.">
+</p>
 
+I shot 10m air rifle for five years. While I was still in school I also joined a dev tools startup called Documatic (it's Rover now), grew their community to 5,000 people and ended up managing the developer advocates. Then college started on top of that, and my shooting suffered because of everything.
 
+Shooting is a sport where you have to be all in to win. So at 19 I picked a lane, and I picked building. When I'm financially free, the rifle comes off the wall.
 
-I currently work as an AI/ML specialist and backend engineer, mainly working at <a href = "https://github.com/Audexis"> @Audexis
+<picture><source media="(max-width: 600px)" srcset="assets/manga/commits-small.svg"><img src="assets/manga/commits.svg" width="100%" alt="My GitHub contributions by month since 2020. Lots in 2020 and 2021, almost none while I was busy with everything above, and a lot again since November 2025."></picture>
 
+## Chapter 2: The startups
 
+<p>
+<a href="https://pyrexis.in"><img src="assets/manga/pyrexis.svg" width="419" alt="Pyrexis breaks into your product before someone else does. There is a hole shaped like me in the login door."></a>
+<a href="https://sunnysideup.world"><img src="assets/manga/sunny.svg" width="419" alt="SunnySideUp turns good creators into good ads."></a>
+</p>
 
-### Github Stats:
+**[Audexis](https://www.audexis.in)** is an AI lab in New Delhi. I've known my cofounder for 13 years but we only decided to do this together 2 years ago lol. We've built AI for defence, which I can't talk about, and a system that values 50,000+ properties for a government using satellite images, which I just did.
 
-<img align="center" src="https://github-readme-stats.vercel.app/api?username=Assassin-1234&show_icons=true&layout-compact&theme=tokyonight&&hide_border=true&count_private=true&include_all_commits=true" alt="Assassin-1234" /> 
-<img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=Assassin-1234&theme=dark" alt="Assassin-1234" /> 
+Right now I'm working on **[Pyrexis](https://pyrexis.in)**. It reads your code, maps out how your app actually works, and then attacks it like a real hacker would. It only reports what it managed to break. If you're building alone with Claude Code or Cursor, get **[Pyrexis mini](https://mini.pyrexis.in)**, it's $5 a month.
 
-### support me!
-<a href="https://www.buymeacoffee.com/AssassiN1234" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee" height="41" width="174"></a>
+**[SunnySideUp](https://sunnysideup.world)** is an influencer and performance marketing agency I'm building with a friend. The AI does the research and the number crunching, we find the creators and make the campaigns.
+
+## Chapter 3: Side quests
+
+<p>
+<img src="assets/manga/rocks.svg" width="419" alt="One week. 78 new asteroids. Not an astronomer by the way. There are exactly 78 rocks in this panel.">
+<img src="assets/manga/brain.svg" width="419" alt="Built a brain reader from scratch. The screen says I am thinking about lunch.">
+<img src="assets/manga/gym.svg" width="419" alt="100 kg bench. Short arms help.">
+<img src="assets/manga/guitar.svg" width="419" alt="Yes, my guitar is pink.">
+</p>
+
+The asteroids are real, I submitted them to the Minor Planet Center. The brain reader is real too, it's an EEG I built from the analog circuit up. I've also got into another company's production AI agent from the outside (through their bug bounty, relax), reported bugs to NASA, built bots that trade prediction markets, and trained a model on a pile of old philosophy books. Sometimes I'm just scraping some corner of the internet nobody has heard of.
+
+Otherwise I'm at the gym or watching anime, which you could probably tell.
+
+## Inventory
+
+| | |
+|:--|:--|
+| **Agents** | `LangGraph` `LangChain` `PydanticAI` `Claude` `OpenAI` `Pinecone` `Milvus` `Neo4j` |
+| **ML** | `PyTorch` `TensorFlow` `scikit-learn` `XGBoost` `Hugging Face` `Pandas` `NumPy` |
+| **Breaking in** | `whitebox` `blackbox` `exploit chaining` `SQL injection` `CVE triage` |
+| **Backend** | `Python` `Node.js` `TypeScript` `C++` `SQL` `FastAPI` `Solidity` |
+| **Running it** | `Docker` `Kubernetes` `AWS` `Azure` `Linux` `CI/CD` |
+| **Making it pretty** | `React` `Three.js` `GLSL` `Tailwind` |
+
+## Next chapter
+
+If you're building something weird, or you need your product broken into, talk to me: [angad@kohli.world](mailto:angad@kohli.world), [LinkedIn](https://www.linkedin.com/in/angad-kohli/) or [X](https://x.com/angad_kohlii).
