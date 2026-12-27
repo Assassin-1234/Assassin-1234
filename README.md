@@ -47,8 +47,6 @@ Otherwise I'm at the gym or watching anime, which you could probably tell.
 
 ## Inventory
 
-<picture><source media="(max-width: 600px)" srcset="assets/manga/bag-small.svg"><img src="assets/manga/bag.svg" width="100%" alt="A small cartoon me under an enormous bag with a rifle, a pink guitar, a telescope, medals, a laptop and a frying pan sticking out. I am saying: it's not heavy."></picture>
-
 <table>
 <tr><td><b>Languages</b></td><td><code>Python</code> <code>C++</code> <code>JavaScript</code> <code>TypeScript</code> <code>SQL</code> <code>GLSL</code> <code>HTML</code> <code>CSS</code></td></tr>
 <tr><td><b>Agents</b></td><td><code>LangGraph</code> <code>LangChain</code> <code>PydanticAI</code> <code>Claude</code> <code>OpenAI</code> <code>Microsoft&nbsp;Foundry</code> <code>multi-agent&nbsp;systems</code> <code>ReAct</code> <code>function&nbsp;calling</code> <code>RAG</code> <code>persistent&nbsp;memory</code> <code>context&nbsp;compression</code> <code>model&nbsp;routing</code> <code>drift&nbsp;detection</code> <code>evals</code></td></tr>
