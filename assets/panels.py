@@ -30,16 +30,26 @@ def p_rifle():
 
 
 def p_bronze():
-    rnd = random.Random(4)
-    art = rays(300, 210, 170, 80, 8, POP, op=.9)
-    for i in range(46):
-        x, y = rnd.uniform(10, 590), rnd.uniform(80, 330)
-        art += f'<rect x="{f(x)}" y="{f(y)}" width="13" height="7" transform="rotate({rnd.randint(0,180)} {f(x)} {f(y)})" fill="{rnd.choice([INK, POP, PAPER])}" stroke="{INK}" stroke-width="2"/>'
-    for x, y, n in ((60, 362, "2"), (220, 306, "1"), (380, 392, "3")):
-        art += f'<rect x="{x}" y="{y}" width="160" height="{H-y+10}" fill="{PAPER}" stroke="{INK}" stroke-width="5"/>' + text(n, x + 80, min(y + 58, 432), 52, cut="loud", anchor=.5)
-    medal = line("M-18-30L0 12L18-30", 6, POP) + f'<circle cy="20" r="17" fill="{POP}" stroke="{INK}" stroke-width="5"/>' + text("3", 0, 28, 22, cut="loud", anchor=.5)
-    art += me(460, 316, .92, "happy", left="M-32-16L-66-56", right="M32-16L66-56", front=medal)
-    return page(W, H, art + caption(["National bronze.", "Made the Indian team."], 20, 20), "National bronze. Made the Indian team.")
+    """80+ medals, so there are 84 in the pile. The one round his neck is from Nationals."""
+    rnd = random.Random(12)
+    art = rays(300, 250, 190, 90, 8, POP, op=.9)
+    def medal(x, y, r, a, c):
+        return (f'<g transform="translate({f(x)} {f(y)}) rotate({a})">' + line("M-11-34L-4-14H4L11-34Z", 3.5, fill=PAPER if c == POP else POP)
+                + f'<circle r="{r}" fill="{c}" stroke="{INK}" stroke-width="4"/><circle r="{f(r*.55)}" fill="none" stroke="{PAPER if c == INK else INK}" stroke-width="2.5"/></g>')
+    top = lambda x: 424 - 50 * math.exp(-((x - 300) / 230) ** 2)
+    pile = []
+    while len(pile) < 84:
+        x = rnd.uniform(8, 592)
+        y = rnd.uniform(top(x), 436)
+        if all(math.hypot(x - a, (y - b) * 1.5) > 19 for a, b in pile):
+            pile.append((x, y))
+    pile.sort(key=lambda q: q[1])
+    colours = [POP, PAPER, POP, "#b9b9b9", PAPER, INK]
+    pile = "".join(medal(x, y, 16, rnd.randint(-40, 40), colours[i % 6]) for i, (x, y) in enumerate(pile))
+    neck = line("M-18-30L0 12L18-30", 6, INK) + f'<circle cy="18" r="19" fill="{PAPER}" stroke="{INK}" stroke-width="5"/>' + text("3", 0, 27, 25, cut="loud", anchor=.5)
+    art += me(286, 310, .92, "happy", left="M-32-16L-74-52", right="M32-16L74-52", front=neck) + pile
+    return page(W, H, art + caption(["80+ medals. National bronze.", "12 international selection trials."], 20, 20) + bubble(["My neck hurts."], 474, 172, (346, 246), 25),
+                "80+ medals. National bronze. 12 international selection trials. My neck hurts.")
 
 
 def p_three():

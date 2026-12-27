@@ -6,12 +6,14 @@ Hey, I'm Angad. I run two startups, I'm doing my BCA in between, and if I set my
 
 <p>
 <img src="assets/manga/rifle.svg" width="419" alt="At 15 I picked up an air rifle.">
-<img src="assets/manga/bronze.svg" width="419" alt="National bronze. Made the Indian team.">
+<img src="assets/manga/bronze.svg" width="419" alt="80+ medals. National bronze. 12 international selection trials.">
 <img src="assets/manga/three.svg" width="419" alt="Also: school and a startup job. I can do all three.">
 <img src="assets/manga/lane.svg" width="419" alt="I could not do all three. So I picked building. The rifle is on the wall with a tag that says BRB.">
 </p>
 
-I shot 10m air rifle for five years. While I was still in school I also joined a dev tools startup called Documatic (it's Rover now), grew their community to 5,000 people and ended up managing the developer advocates. Then college started on top of that, and my shooting suffered because of everything.
+I shot 10m air rifle for five years. That got me 80+ medals, a bronze at Nationals, 12 international selection trials and a spot on the Indian team.
+
+While I was still in school I also joined a dev tools startup called Documatic (it's Rover now), grew their community to 5,000 people and ended up managing the developer advocates. Then college started on top of that, and my shooting suffered because of everything.
 
 Shooting is a sport where you have to be all in to win. So at 19 I picked a lane, and I picked building. When I'm financially free, the rifle comes off the wall.
 
