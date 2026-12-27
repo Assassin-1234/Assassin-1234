@@ -45,14 +45,14 @@ Otherwise I'm at the gym or watching anime, which you could probably tell.
 
 ## Inventory
 
-| | |
-|:--|:--|
-| **Agents** | `LangGraph` `LangChain` `PydanticAI` `Claude` `OpenAI` `Pinecone` `Milvus` `Neo4j` |
-| **ML** | `PyTorch` `TensorFlow` `scikit-learn` `XGBoost` `Hugging Face` `Pandas` `NumPy` |
-| **Breaking in** | `whitebox` `blackbox` `exploit chaining` `SQL injection` `CVE triage` |
-| **Backend** | `Python` `Node.js` `TypeScript` `C++` `SQL` `FastAPI` `Solidity` |
-| **Running it** | `Docker` `Kubernetes` `AWS` `Azure` `Linux` `CI/CD` |
-| **Making it pretty** | `React` `Three.js` `GLSL` `Tailwind` |
+<table>
+<tr><td><b>Agents</b></td><td><code>LangGraph</code> <code>LangChain</code> <code>PydanticAI</code> <code>Claude</code> <code>OpenAI</code> <code>Pinecone</code> <code>Milvus</code> <code>Neo4j</code></td></tr>
+<tr><td><b>ML</b></td><td><code>PyTorch</code> <code>TensorFlow</code> <code>scikit-learn</code> <code>XGBoost</code> <code>Hugging Face</code> <code>Pandas</code> <code>NumPy</code></td></tr>
+<tr><td><b>Breaking in</b></td><td><code>whitebox</code> <code>blackbox</code> <code>exploit chaining</code> <code>SQL injection</code> <code>CVE triage</code></td></tr>
+<tr><td><b>Backend</b></td><td><code>Python</code> <code>Node.js</code> <code>TypeScript</code> <code>C++</code> <code>SQL</code> <code>FastAPI</code> <code>Solidity</code></td></tr>
+<tr><td><b>Running it</b></td><td><code>Docker</code> <code>Kubernetes</code> <code>AWS</code> <code>Azure</code> <code>Linux</code> <code>CI/CD</code></td></tr>
+<tr><td><b>Making it pretty</b></td><td><code>React</code> <code>Three.js</code> <code>GLSL</code> <code>Tailwind</code></td></tr>
+</table>
 
 ## Next chapter
 
