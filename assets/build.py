@@ -82,9 +82,9 @@ def cover(small):
 
 
 def commits(data, small):
-    w, h = (640, 700) if small else (1200, 540)
+    w, h = (640, 700) if small else (1200, 460)
     months, keys = data["months"], list(data["months"])
-    base, tall, left = h - 58, (230 if small else 236), 22
+    base, tall, left = h - 58, (230 if small else 200), 22
     pitch = (w - 2 * left) / len(keys)
     recent = keys[-14:]
     star = max(recent, key=lambda m: months[m])
@@ -111,8 +111,8 @@ def commits(data, small):
         art += text(stats[1][0], 26, 298, 50, cut="loud") + text(stats[1][1], 26, 328, 23) + text(stats[2][0], 200, 298, 50, cut="loud") + text(stats[2][1], 200, 328, 23)
         art += text("busy, see above", left + 36 * pitch, base - 26, 23, anchor=.5)
     else:
-        art += text(stats[0][0], 400, 214, 128, POP, "loud", 0, f'stroke="{INK}" stroke-width="12" stroke-linejoin="round" paint-order="stroke"') + text(stats[0][1], 404, 268, 25)
-        art += text(stats[1][0], 404, 348, 60, cut="loud") + text(stats[1][1], 406, 378, 23) + text(stats[2][0], 610, 348, 60, cut="loud") + text(stats[2][1], 612, 378, 23)
+        art += text(stats[0][0], 400, 166, 128, POP, "loud", 0, f'stroke="{INK}" stroke-width="12" stroke-linejoin="round" paint-order="stroke"') + text(stats[0][1], 404, 220, 25)
+        art += text(stats[1][0], 404, 298, 60, cut="loud") + text(stats[1][1], 406, 328, 23) + text(stats[2][0], 610, 298, 60, cut="loud") + text(stats[2][1], 612, 328, 23)
         art += text("busy, see above", left + 42 * pitch, base - 24, 22, anchor=.5)
     art += caption(["Meanwhile, on GitHub"], 20, 20)
     return page(w, h, art, f"{data['last_year']:,} contributions in the last 12 months, {data['total']:,} since {START}, {data['stars']} stars. Best recent month: {say}", BOB + BLINK)
