@@ -35,7 +35,9 @@ The asteroids are real, I submitted them to the Minor Planet Center. The brain r
 
 Otherwise I'm at the gym or watching anime, which you could probably tell.
 
-## Inventory
+<details>
+<summary><h2>Inventory</h2><picture><source media="(max-width: 600px)" srcset="assets/manga/bag-small.svg"><img src="assets/manga/bag.svg" width="100%" alt="111 things in the bag, from Python to EEG hardware. Click to open the full list."></picture></summary>
+<br>
 
 <table>
 <tr><td><b>Languages</b></td><td><code>Python</code> <code>C++</code> <code>JavaScript</code> <code>TypeScript</code> <code>SQL</code> <code>GLSL</code> <code>HTML</code> <code>CSS</code></td></tr>
@@ -51,6 +53,8 @@ Otherwise I'm at the gym or watching anime, which you could probably tell.
 <tr><td><b>Weird stuff</b></td><td><code>EEG&nbsp;hardware</code> <code>analog&nbsp;circuits</code> <code>signal&nbsp;processing</code> <code>wake&nbsp;words</code> <code>network&nbsp;bonding</code> <code>peer-to-peer&nbsp;compute</code> <code>smart&nbsp;contracts</code> <code>prediction&nbsp;markets</code></td></tr>
 <tr><td><b>People stuff</b></td><td><code>developer&nbsp;advocacy</code> <code>community&nbsp;building</code> <code>technical&nbsp;writing</code> <code>SEO</code> <code>go-to-market</code> <code>product&nbsp;roadmaps</code> <code>user&nbsp;research</code> <code>enterprise&nbsp;sales</code></td></tr>
 </table>
+
+</details>
 
 ## Next chapter
 

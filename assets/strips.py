@@ -162,3 +162,56 @@ def strips():
     a, b = SWING + BLINK, WAVE + FLOAT + BLINK
     return {"lane-strip": strip(one, [[346, 288, 292, 274]], LANE, a), "lane-strip-small": strip(one, [[348, 292], [324, 316]], LANE, a),
             "quests-strip": strip(three, [[366, 294, 276, 264]], QUESTS, b), "quests-strip-small": strip(three, [[346, 294], [320, 320]], QUESTS, b)}
+
+
+def packed():
+    """The bag. (0, 0) is the middle of its bottom edge."""
+    guitar = line("M0-60V-190", 22) + line("M0-60V-188", 12, "#8a5a3c") + line("M-15-190L-11-238H13L15-190Z", 5, fill=PINK) + line("M-40 40C-66 0-44-24-34-40-30-66-12-62 0-58 12-62 30-66 34-40 44-24 66 0 40 40Z", 5, fill=PINK)
+    scope = line("M-20 60V-110H20V60Z", 5, fill=POP) + line("M-27-110V-156H27V-110Z", 5, fill=PAPER) + line("M-20-70H20", 5)
+    pan = line("M0 70V-20", 13) + f'<circle cy="-60" r="46" fill="{INK}"/><circle cy="-60" r="32" fill="{PAPER}"/><circle cy="-60" r="14" fill="{POP}"/>'
+    book = line("M-36-50H36V50H-36Z", 5, fill=PAPER) + line("M-24-50V50M-8-24H22M-8-6H22", 4)
+    medal = line("M-20-64L0 0L20-64", 9, POP) + f'<circle cy="14" r="25" fill="{PAPER}" stroke="{INK}" stroke-width="5"/>' + text("3", 0, 26, 33, cut="loud", anchor=.5)
+    out = at(-112, -310, -28, .92, guitar) + at(4, -314, 8, .95, scope) + at(116, -300, -62, 1.02, rifle()) + at(62, -336, 22, .95, pan) + at(-56, -336, -14, .95, book)
+    out += line("M-150-300C-200-270-206-200-206-50Q-206-6-160-6H160Q206-6 206-50C206-200 200-270 150-300Z", 7, fill="#d9d9d9") + line("M-90-6V-120H90V-6", 6) + line("M-96-122H96", 13)
+    return out + line("M-160-318Q0-338 160-318L156-286Q0-304-156-286Z", 6, fill=INK) + at(-112, -230, 6, .95, medal)
+
+
+# what shows without opening it; the README table has everything
+TAGS = ["Python", "TypeScript", "C++", "LangGraph", "PyTorch", "Claude", "React", "PostgreSQL", "Docker", "Kubernetes", "AWS Lambda", "exploit chaining", "Three.js", "EEG hardware"]
+
+
+def tags(names, x, y, right, size, step):
+    rnd, out, x0 = random.Random(5), "", x
+    for i, n in enumerate(names):
+        w = width(n, size) + 28
+        if x + w > right:
+            x, y = x0, y + step
+        c = (POP, PAPER, INK)[i % 3] if n[0] != "+" else PAPER
+        out += (f'<g transform="translate({f(x + w / 2)} {y}) rotate({rnd.uniform(-3, 3):.1f})"><rect x="{f(-w / 2)}" y="{f(-size * .85)}" width="{f(w)}" height="{f(size * 1.7)}" rx="6" fill="{c}" stroke="{INK}" stroke-width="4"/>'
+                + text(n, 0, size * .36, size, PAPER if c == INK else INK, anchor=.5) + "</g>")
+        x += w + 12
+    return out
+
+
+def bag(count, small):
+    """The lid of the inventory: click it and the table opens."""
+    w, h = (640, 520) if small else (1200, 270)
+    foot = 262 if small else 244
+    art = rays(150, 150, 190, 90, 5, "#dedede", 1400) + f'<rect y="{foot}" width="{w}" height="{h - foot}" fill="{PAPER}"/>' + line(f"M0 {foot}H{w}", 5)
+    art += at(118, foot + 2, 0, .45, packed())
+    art += me(276, foot - 57, .8, "smug", left="M-32-14Q-62 4-36 22", right="M32-14Q62 4 36 22", look=3)
+    big = f'stroke="{INK}" stroke-width="10" stroke-linejoin="round" paint-order="stroke"'
+    x, y = (384, 96) if small else (392, 92)
+    art += text(str(count), x, y, 88, POP, "loud", 0, big)
+    nx = x + width(str(count), 88, "loud") + 18
+    art += text("things", nx, y - 36, 27) + text("in the bag", nx, y - 4, 27)
+    # the button
+    label = "Open the bag"
+    bw = width(label, 26) + 76
+    bx, by = (384, 138) if small else (w - bw - 28, 30)
+    art += f'<rect x="{f(bx)}" y="{by}" width="{f(bw)}" height="58" rx="10" fill="{INK}"/>' + text(label, bx + 20, by + 38, 26, PAPER) + f'<path class="nudge" d="M{f(bx + bw - 44)} {by + 24}h24l-12 15Z" fill="{POP}"/>'
+    shown = TAGS if small else [t for t in TAGS if t not in ("PostgreSQL", "Kubernetes", "AWS Lambda", "Three.js")]
+    names = shown + [f"+{count - len(shown)} more"]
+    art += tags(names, 24, 314, w - 16, 23, 54) if small else tags(names, 392, 148, w - 22, 24, 56)
+    nudge = "@keyframes nudge{0%,to{transform:translateY(-2px)}50%{transform:translateY(4px)}}.nudge{animation:nudge 1.2s ease-in-out infinite}"
+    return page(w, h, art, f"{count} things in the bag. Click to open the full list.", BLINK + nudge)
