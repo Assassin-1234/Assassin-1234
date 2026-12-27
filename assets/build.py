@@ -52,6 +52,21 @@ def fetch():
 BOB = "@keyframes bob{0%,to{transform:translateY(0)}50%{transform:translateY(-7px)}}.bob{animation:bob 1.6s ease-in-out infinite}"
 
 
+SWAY = "@keyframes sway{0%,to{transform:rotate(-1.3deg)}50%{transform:rotate(1.6deg)}}.sway{animation:sway 3.2s ease-in-out infinite}"
+BOOKS = [("ASTRONOMY", 176, 0, INK), ("ELECTRONICS", 178, 3, PAPER), ("SATELLITES", 172, -4, POP), ("HACKING", 154, 6, PAPER), ("MARKETS", 160, -6, INK), ("GUITAR", 140, 4, PAPER)]
+
+
+def books(thick=52):
+    """Everything I knew nothing about. Stands on (0, 0); the top half isn't stable."""
+    def one(i):
+        name, w, dx, c = BOOKS[i]
+        ink, y = (PAPER if c == INK else INK), -(i + 1) * thick
+        out = f'<rect x="{f(dx - w / 2)}" y="{y}" width="{w}" height="{thick}" rx="7" fill="{c}" stroke="{INK}" stroke-width="5"/>'
+        out += "".join(line(f"M{f(dx + k * (w / 2 - 13))} {y + 5}v{thick - 10}", 4, ink) for k in (-1, 1))
+        return out + text(name, dx, y + thick / 2 + 8, 23, ink, "loud", .5)
+    return "".join(map(one, range(3))) + f'<g transform="translate(0 {-3 * thick})"><g class="sway"><g transform="translate(0 {3 * thick})">' + "".join(map(one, range(3, 6))) + "</g></g></g>"
+
+
 def cover(small):
     w, h = (640, 860) if small else (1200, 540)
     size = 208 if small else 256
@@ -60,26 +75,19 @@ def cover(small):
     if small:
         art = f'<path d="M0 440L640 372V860H0Z" fill="{POP}"/><path d="M0 440L640 372V860H0Z" fill="url(#t1)" opacity=".35"/>' + line("M0 440L640 372", 6)
         art += text("ANGAD", 24, 36 + cap, size, cut="loud") + text("KOHLI", 24, 58 + 2 * cap, size, cut="loud")
-        cx, cy, s, foot = 452, 652, 1.1, 742
+        cx, cy, s, foot, pile = 324, 652, 1.1, 742, 520
     else:
         art = f'<path d="M848 0H1200V540H770Z" fill="{POP}"/><path d="M848 0H1200V540H770Z" fill="url(#t1)" opacity=".35"/>' + line("M848 0L770 540", 6)
         art += text("ANGAD", 34, 40 + cap, size, cut="loud") + text("KOHLI", 34, 66 + 2 * cap, size, cut="loud")
-        cx, cy, s, foot = 985, 420, 1.14, 511
-    # the ruler goes well past him
-    rx, top = cx + 116 * (1 if not small else .95), foot - (436 if not small else 372)
-    art += f'<rect x="{f(rx)}" y="{f(top)}" width="46" height="{f(foot - top)}" fill="{PAPER}" stroke="{INK}" stroke-width="5"/>'
-    for i in range(1, int((foot - top) / 22)):
-        art += line(f"M{f(rx)} {f(foot - i * 22)}h{26 if i % 5 == 0 else 14}", 4)
-    hair = cy - 199 * s
-    art += line(f"M{f(cx + 30)} {f(hair)}H{f(rx + 46)}", 5, PAPER)
-    art += line(f"M{cx - 110} {foot}H{f(rx + 60)}", 6)
-    guy = me(cx, cy, s, "smug", left="M-32-14Q-62 4-36 22", right="M32-14Q62 4 36 22", look=-3)
-    art += f'<g>{guy}</g>'
+        cx, cy, s, foot, pile = 902, 420, 1.14, 511, 1092
+    art += line(f"M{cx - 90} {foot}H{f(pile + 98)}", 6) + f'<g transform="translate({pile} {foot - 3})">{books()}</g>'
+    art += me(cx, cy, s, "smug", left="M-32-14Q-62 4-36 22", right="M32-14Q58 2 88-18", look=3)
+    says = ["How hard", "can it be?"]
     if small:
-        art += bubble(["Yes, I'm short.", "Moving on."], 172, 566, (372, 588), 31) + caption(sub, 24, 770, 25)
+        art += bubble(says, 128, 560, (246, 584), 31) + caption(sub, 24, 770, 25)
     else:
-        art += bubble(["Yes, I'm short.", "Moving on."], 966, 96, (976, 184), 28) + caption(sub, 40, 446, 25)
-    return page(w, h, art, "Angad Kohli. Cofounder of Audexis and SunnySideUp. Ex rifle shooter, will be back. Standing next to a ruler, saying: yes, I'm short, moving on.", BLINK)
+        art += bubble(says, 980, 92, (930, 184), 30) + caption(sub, 40, 446, 25)
+    return page(w, h, art, "Angad Kohli. Cofounder of Audexis and SunnySideUp. Ex rifle shooter, will be back. Leaning on a tower of books about astronomy, electronics, satellites, hacking, markets and guitar, saying: how hard can it be?", BLINK + SWAY)
 
 
 def commits(data, small):

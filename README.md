@@ -1,4 +1,4 @@
-<a href="https://kohli.world"><picture><source media="(max-width: 600px)" srcset="assets/manga/cover-small.svg"><img src="assets/manga/cover.svg" width="100%" alt="Manga cover. Angad Kohli, cofounder of Audexis and SunnySideUp, ex rifle shooter, will be back. A small cartoon me is standing next to a ruler saying: yes, I'm short, moving on."></picture></a>
+<a href="https://kohli.world"><picture><source media="(max-width: 600px)" srcset="assets/manga/cover-small.svg"><img src="assets/manga/cover.svg" width="100%" alt="Manga cover. Angad Kohli, cofounder of Audexis and SunnySideUp, ex rifle shooter, will be back. A small cartoon me is leaning on a wobbly tower of books about astronomy, electronics, satellites, hacking, markets and guitar, saying: how hard can it be?"></picture></a>
 
 Hey, I'm Angad. I run two startups, I'm doing my BCA in between, and if I set my mind to something I just do it, doesn't matter if I know anything about it yet. This is how I ended up here.
 
